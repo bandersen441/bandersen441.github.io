@@ -74,7 +74,7 @@
 							<div class="content">
 								<div class="inner">
 									<h2>About Me</h2>
-									<p>I am currently a postdoctoral scholar in the Astronomy and Astrophysics department at UC Santa Cruz. My research interests lie in the study of Fast Radio Bursts (FRBs) and pulsars through the development of new radio telescopes and detection algorithms. I am a member of the <a href="https://www.chime-frb.ca">CHIME/FRB Collaboration</a>. I completed my PhD in Physics in 2025 at McGill University, with <a href="https://www.physics.mcgill.ca/~vkaspi/">Vicky Kaspi</a> as my advisor. For my PhD program, I am built hardware and software to enable milliarcsecond localizations of FRBs using the CHIME/FRB Outrigger telescopes (see <a href="https://mcgill.scholaris.ca/items/44b22fa4-c771-4a24-b2db-fa665c6034fa">my thesis</a> for more details). Now that the telescopes are commissioned, I am using these localizations to learn more about the surrounding environments of FRB sources through follow-up of their host galaxies with multiwavelength observations.</p>
+									<p>I am currently a postdoctoral scholar in the Astronomy and Astrophysics department at UC Santa Cruz. My research interests lie in the study of Fast Radio Bursts (FRBs) and pulsars through the development of new radio telescopes and detection algorithms. In 2025, I completed my PhD in Physics at McGill University with <a href="https://www.physics.mcgill.ca/~vkaspi/">Vicky Kaspi</a> as my advisor. For my PhD program, I built hardware and software to enable milliarcsecond localizations of FRBs using the CHIME/FRB Outrigger telescopes (see <a href="https://mcgill.scholaris.ca/items/44b22fa4-c771-4a24-b2db-fa665c6034fa">my thesis</a> for more details). Now that the telescopes are commissioned, I use these localizations to learn more about the surrounding environments of FRB sources through follow-up of their host galaxies with multiwavelength observations.</p>
 
 									<p>In 2021, I completed my <a href="https://escholarship.mcgill.ca/concern/theses/zw12z9943?locale=en">Physics MSc thesis</a> at McGill University on FRB flux calibration using the CHIME radio telescope. Before that, I graduated from the University of Virginia (UVA) in May 2018 with bachelors degrees in both Astrophysics and Computer Science. For my <a href="https://ui.adsabs.harvard.edu/abs/2018ApJ...863L..13A/abstract">senior thesis</a> at UVA, I worked with Scott Ransom to extend the <a href="https://github.com/scottransom/presto">PRESTO </a> binary pulsar search software to account for orbital "jerk".</p>
 
@@ -83,9 +83,11 @@
 							</div>
 						</section>
 					</section>
+					<section id="two" class="style2 spotlights">
 					        <section>
 							<div class="content">
 								<div class="inner">
+								  <h2>Research</h2>
 								  <h3>CHIME/FRB Outriggers</h3>
 								  <p>Every day, several hundred millisecond-duration explosions of radio light, known as a fast radio bursts (FRBs), arrive at Earth from distant galaxies. In just a millisecond, a typical FRB releases as much energy as the Sun does in three days (~10<sup>36</sup> - 10<sup>42</sup> erg or ten quadrillion times global energy consumption since 1990). Since their discovery in 2007, the exact origin of FRBs has remained one of the greatest new mysteries in astrophysics.</p>
 									<p>One promising new way to investigate FRB origin scenarios is to study the properties of the galaxies that FRBs come from. However, by itself, CHIME can only confidently pinpoint a burst to within an arcminute, which is insufficient for confidently associating all but the nearest host galaxies in the local Universe. To address this challenge with the CHIME/FRB collaboration, I have developed key software and hardware for operating three other "outrigger" telescopes spread throughout North America to improve CHIME’s localizing capabilities to within 100 milliarcseconds through Very Long Baseline Interferometry (VLBI). With this enhancement, CHIME will soon be positioned to revolutionize the FRB field through the study of many FRB host galaxies. During my PhD, I built the outrigger at Green Bank Observatory (GBO) from the ground up: I installed 128 feeds and 10 km of cabling to form the analog chain, constructed the on-site compute cluster (F- and X-engine), commissioned calibration and beamforming capabilities for the telescope to operate as a stand-alone instrument, and validated VLBI localization accuracy with CHIME by observing radio sources of known position.</p>
@@ -96,12 +98,10 @@
 								<p><b>Top:</b> Aug 25th, 2024: The deployment crew installing the Hat Creek Observatory (HCO) outrigger analog chain. <b>Bottom:</b> A map showing the locations of the outrigger telescopes.</p>
 							</div>
 						</section>
-					
-					<section id="two" class="style2 spotlights">
+
 					       <section>
 							<div class="content">
 								<div class="inner">
-									<h2>Research</h2>
 									<h3>CHIME/FRB Flux Calibration</h3>
 									<p>The CHIME telescope's novel cylindrical design gives it a 200 square degree field of view and a large collecting area. These design choices make CHIME a particularly good FRB detector, however, it also gives CHIME a truly byzantine sensitivity pattern. As a function of frequency, CHIME's sensitivity exhibits sharp discontinuities from CHIME/FRB's novel beamforming scheme ("FFT beamforming") superimposed on top of a complex ripple from the primary beam response that changes rapidly as a function of sky location. This variable response poses a difficult challenge for calibrating physical fluxes for FRBs detected with CHIME, which are crucial for answering scientific questions about FRB energies. During my MSc, I developed an automated software pipeline that calibrates FRBs in real-time by continuously observing and processing calibrator sources of known flux as they transit the telescope. With this pipeline, I was responsible for calibrating all 535 bursts published in the first CHIME/FRB catalog! See more here: <a href="https://ui.adsabs.harvard.edu/abs/2023AJ....166..138A/abstract">paper link</a></p>
 								</div>
@@ -116,7 +116,7 @@
 							<div class="content">
 								<div class="inner">
 									<h3>Binary Pulsars</h3>
-									<p>Of the more than ~3,000 Galactic pulsars currently known, only ~300 are in binary systems. Binaries are challenging to detect because orbital motion and companion interactions modulate or obscure the pulsar's regular periodic emission. While I was an undergraduate, one avenue of focus for my research was improving search algorithms to enable identification and timing of these binary pulsar systems. For my undergraduate thesis, I worked with NRAO astronomer Scott Ransom to implement a "jerk" search for the <a href="https://github.com/scottransom/presto">PRESTO </a> software package. This algorithm has been used in a wide range of pulsar surveys, from <a href="https://ui.adsabs.harvard.edu/abs/2021ApJ...914...30L">ALMA searches for Galactic center pulsars</a> to  <a href="https://ui.adsabs.harvard.edu/abs/2021MNRAS.504.1407R">globular cluster searches with MeerKAT</a>. See more here: <a href="https://ui.adsabs.harvard.edu/abs/2023AJ....166..138A/abstract">paper link</a></p>
+									<p>Of the more than ~3,000 Galactic pulsars currently known, only ~300 are in binary systems. Binaries are challenging to detect because orbital motion and companion interactions modulate or obscure the pulsar's regular periodic emission. While I was an undergraduate, one avenue of focus for my research was improving search algorithms to enable identification and timing of these binary pulsar systems. For my undergraduate thesis, I worked with NRAO astronomer Scott Ransom to implement a "jerk" search for the <a href="https://github.com/scottransom/presto">PRESTO </a> software package. This algorithm has been used in a wide range of pulsar surveys, from <a href="https://ui.adsabs.harvard.edu/abs/2021ApJ...914...30L">ALMA searches for Galactic center pulsars</a> to  <a href="https://ui.adsabs.harvard.edu/abs/2021MNRAS.504.1407R">globular cluster searches with MeerKAT</a>. See more here: <a href="https://ui.adsabs.harvard.edu/abs/2018ApJ...863L..13A/abstract">paper link</a></p>
 									<p>Of the ~300 pulsars in binary systems, only 6 are in orbit with a main sequence companion. Using the CHIME radio telescope, I discovered and timed the sixth such pulsar, J2108+45 (affectionately known as the "Snowbird"). This kind of binary emerges in the early stages of the evolution of two high-mass stars, where the initially more massive star undergoes a supernova to become a neutron star. I used CHIME and Very Large Array (VLA) observations to identify J2108+45's companion as EM<sup>*</sup> UHA 138, an O/B/Be-type star. J2108+45 undergoes periods of substantial eclipse and significant changes to its pulse profile due to dispersive delay and scattering, indicating interactions with a circumstellar disk or very dense stellar wind surrounding EM<sup>*</sup> UHA 138. Notably, J2108+45's orbital eccentricity is unusually low, e = 0.09, whereas the other five main sequence binaries have e > 0.6. This poses a mystery for our current understanding of binary star evolution, as such binaries are expected to have large eccentricities from the "kick" imparted to the neutron star as it formed from a core-collapse supernova. See more here: <a href="https://ui.adsabs.harvard.edu/abs/2023ApJ...943...57A/abstract">paper link</a></p>
 								</div>
 							</div>
@@ -161,50 +161,95 @@
 									<h2>Publications</h2>
 									<h3>First Author</h3>
 									<ol>
-									  <li>
-										    <b>Flux Calibration of CHIME/FRB Intensity Data</b>, <i>Bridget C. Andersen</i>, Chitrang Patel, Charanjot Brar, [and 11 others]. Published: AJ 166, 138. (2023) [<a href="https://arxiv.org/abs/2305.11302">arXiv:2305.11302</a>, <a href="https://ui.adsabs.harvard.edu/abs/2023AJ....166..138A/abstract">ADS:2023AJ....166..138A</a>]
-										  </li>
-										  <li>
-										    <b>CHIME Discovery of a Binary Pulsar with a Massive Non-Degenerate Companion</b>, <i>Bridget C. Andersen</i>, E. Fonseca, J. W. McKee [and 25 others]. Published: ApJ 943, 57. (2023) [<a href="https://arxiv.org/abs/2209.06895">arXiv:2209.06895</a>, <a href="https://ui.adsabs.harvard.edu/abs/2023ApJ...943...57A/abstract">ADS:2023ApJ...943...57A</a>]
-										  </li>
-										  <li>
-										    <b>The Mass Evolution of Protostellar Disks and Envelopes in the Perseus Molecular Cloud</b>, <i>Bridget C. Andersen</i>, Ian W. Stephens, Michael M. Dunham [and 8 others]. Published: ApJ 873, 54. (2019) [<a href="https://arxiv.org/abs/1902.05956">arXiv:1902.05956</a>, <a href="https://ui.adsabs.harvard.edu/abs/2019ApJ...873...54A/abstract">ADS:2019ApJ...873...54A</a>]
-										  </li>
-										  <li>
-										    <b>A Fourier Domain "Jerk" Search for Binary Pulsars</b>, <i>Bridget C. Andersen</i>, Scott M. Ransom. Published: ApJL 863L, 13. (2018) [<a href="https://arxiv.org/abs/1807.07900">arXiv:1807.07900</a>, <a href="https://ui.adsabs.harvard.edu/abs/2018ApJ...863L..13A/abstract">ADS:2018ApJ...863L..13A</a>]
-										  </li>
-										</ol>
+										<li>
+											<b>Illuminating the PATH: Exploring Biases in the PATH Host Galaxy Association Framework</b>, <i>Bridget C. Andersen</i>, J. Xavier Prochaska, Shion Andrew, [and 24 others]. Under review. (2026) [<a href="https://arxiv.org/abs/2612.08498">arXiv:2612.08498</a>, <a href="https://ui.adsabs.harvard.edu/abs/2026arXiv261208498A/abstract">ADS:2026arXiv261208498A</a>]
+										</li>
+										<li>
+											<b>Commissioning Status of the Green Bank CHIME/FRB Outrigger</b>, <i>Bridget C. Andersen</i>. Published: 2024 USNC-URSI National Radio Science Meeting (NRSM), IEEE, 286. (2024) [<a href="https://doi.org/10.23919/USNC-URSINRSM60317.2024.10465212">DOI:10.23919/USNC-URSINRSM60317.2024.10465212</a>, <a href="https://ui.adsabs.harvard.edu/abs/2024usnc.conf..286A/abstract">ADS:2024usnc.conf..286A</a>]
+										</li>
+										<li>
+											<b>Flux Calibration of CHIME/FRB Intensity Data</b>, <i>Bridget C. Andersen</i>, Chitrang Patel, Charanjot Brar, [and 11 others]. Published: AJ 166, 138. (2023) [<a href="https://arxiv.org/abs/2305.11302">arXiv:2305.11302</a>, <a href="https://ui.adsabs.harvard.edu/abs/2023AJ....166..138A/abstract">ADS:2023AJ....166..138A</a>]
+										</li>
+										<li>
+											<b>CHIME Discovery of a Binary Pulsar with a Massive Non-Degenerate Companion</b>, <i>Bridget C. Andersen</i>, E. Fonseca, J. W. McKee [and 25 others]. Published: ApJ 943, 57. (2023) [<a href="https://arxiv.org/abs/2209.06895">arXiv:2209.06895</a>, <a href="https://ui.adsabs.harvard.edu/abs/2023ApJ...943...57A/abstract">ADS:2023ApJ...943...57A</a>]
+										</li>
+										<li>
+											<b>The Mass Evolution of Protostellar Disks and Envelopes in the Perseus Molecular Cloud</b>, <i>Bridget C. Andersen</i>, Ian W. Stephens, Michael M. Dunham [and 8 others]. Published: ApJ 873, 54. (2019) [<a href="https://arxiv.org/abs/1902.05956">arXiv:1902.05956</a>, <a href="https://ui.adsabs.harvard.edu/abs/2019ApJ...873...54A/abstract">ADS:2019ApJ...873...54A</a>]
+										</li>
+										<li>
+											<b>A Fourier Domain "Jerk" Search for Binary Pulsars</b>, <i>Bridget C. Andersen</i>, Scott M. Ransom. Published: ApJL 863L, L13. (2018) [<a href="https://arxiv.org/abs/1807.07900">arXiv:1807.07900</a>, <a href="https://ui.adsabs.harvard.edu/abs/2018ApJ...863L..13A/abstract">ADS:2018ApJ...863L..13A</a>]
+										</li>
+									</ol>
 									<h3>Select Supporting Author</h3>
-									<p>Here I highlight a select subset of publications that I significantly contributed to as a supporting author. For a full list of publications, see my <a href="https://ui.adsabs.harvard.edu/search/filter_author_facet_hier_fq_author=OR&filter_author_facet_hier_fq_author=author_facet_hier%3A%221%2FAndersen%2C%20B%2FAndersen%2C%20B%20%20C%22&filter_author_facet_hier_fq_author=author_facet_hier%3A%221%2FAndersen%2C%20B%2FAndersen%2C%20Bridget%20C%22&filter_property_fq_property=AND&filter_property_fq_property=property%3A%22refereed%22&fq=%7B!type%3Daqp%20v%3D%24fq_author%7D&fq=%7B!type%3Daqp%20v%3D%24fq_property%7D&fq_author=(author_facet_hier%3A%221%2FAndersen%2C%20B%2FAndersen%2C%20B%20%20C%22%20OR%20author_facet_hier%3A%221%2FAndersen%2C%20B%2FAndersen%2C%20Bridget%20C%22)&fq_property=(property%3A%22refereed%22)&q=%20%20author%3A%22Andersen%2C%20Bridget%20C%22&sort=date%20desc%2C%20bibcode%20desc&p_=0">ADS record</a>.</p>
+									<p>Here I highlight a select subset of publications that I significantly contributed to as a supporting author. For the full list of <b>38 refereed publications</b>, see my <a href="https://ui.adsabs.harvard.edu/search/filter_author_facet_hier_fq_author=OR&filter_author_facet_hier_fq_author=author_facet_hier%3A%221%2FAndersen%2C%20B%2FAndersen%2C%20B%20%20C%22&filter_author_facet_hier_fq_author=author_facet_hier%3A%221%2FAndersen%2C%20B%2FAndersen%2C%20Bridget%20C%22&filter_property_fq_property=AND&filter_property_fq_property=property%3A%22refereed%22&fq=%7B!type%3Daqp%20v%3D%24fq_author%7D&fq=%7B!type%3Daqp%20v%3D%24fq_property%7D&fq_author=(author_facet_hier%3A%221%2FAndersen%2C%20B%2FAndersen%2C%20B%20%20C%22%20OR%20author_facet_hier%3A%221%2FAndersen%2C%20B%2FAndersen%2C%20Bridget%20C%22)&fq_property=(property%3A%22refereed%22)&q=%20%20author%3A%22Andersen%2C%20Bridget%20C%22&sort=date%20desc%2C%20bibcode%20desc&p_=0">ADS record</a>.</p>
 									<ol>
-									          <li>
-										    <b>Sub-second periodicity in a fast radio burst</b>, CHIME/FRB Collaboration. Published: Nature 607, 256. (2022) [<a href="https://arxiv.org/abs/2107.08463">arXiv:2107.08463</a>, <a href="https://ui.adsabs.harvard.edu/abs/2022Natur.607..256C/abstract">ADS:2022Natur.607..256C</a>]
-										  </li>
-									          <li>
-										    <b>A Sudden Period of High Activity from Repeating Fast Radio Burst 20201124A</b>, Adam E. Lanman, <i>Bridget C. Andersen</i>, Pragya Chawla. Published: ApJL 927, 59L. (2022) [<a href="https://arxiv.org/abs/2109.09254">arXiv:2109.09254</a>, <a href="https://ui.adsabs.harvard.edu/abs/2022ApJ...927...59L/abstract">ADS:2022ApJ...927...59L</a>]
-										  </li>
-									          <li>
-										    <b>The First CHIME/FRB Fast Radio Burst Catalog</b>, CHIME/FRB Collaboration. Published: ApJS 257, 59. (2021) [<a href="https://arxiv.org/abs/2106.04352">arXiv:2106.04352</a>, <a href="https://ui.adsabs.harvard.edu/abs/2021ApJS..257...59C/abstract">ADS:2021ApJS..257...59C</a>]
-										  </li>
-									          <!-- <li> -->
-										  <!--   <b>A Nearby Repeating Fast Radio Burst in the Direction of M81</b>, M. Bhardwaj, B. M. Gaensler, V. M. Kaspi [and 23 others, including <i>Bridget C. Andersen</i>]. Published: ApJL 910, L18. (2021) [<a href="https://arxiv.org/abs/2103.01295">arXiv:2103.01295</a>] -->
-										  <!-- </li> -->
-									          <li>
-										    <b>A bright millisecond-duration radio burst from a Galactic magnetar</b>, CHIME/FRB Collaboration. Published: Nature 587, 54--58. (2020) [<a href="https://arxiv.org/abs/2005.10324">arXiv:2005.10324</a>, <a href="https://ui.adsabs.harvard.edu/abs/2020Natur.587...54C/abstract">ADS:2020Natur.587...54C</a>]
-										  </li>
-									          <li>
-										    <b>Periodic activity from a fast radio burst source</b>, CHIME/FRB Collaboration. Published: Nature 582, 351–-355. (2020) [<a href="https://arxiv.org/abs/2001.10275">arXiv:2001.10275</a>, <a href="https://ui.adsabs.harvard.edu/abs/2020Natur.582..351C/abstract">ADS:2020Natur.582..351C</a>]
-										  </li>
-									          <li>
-										    <b>Detection of Repeating FRB 180916.J0158+65 Down to Frequencies of 300 MHz</b>, P. Chawla, <i>Bridget C. Andersen</i>, M. Bhardwaj. Published: ApJL 896, L41. (2020) [<a href="https://arxiv.org/abs/2004.02862">arXiv:2004.02862</a>, <a href="https://ui.adsabs.harvard.edu/abs/2020ApJ...896L..41C/abstract">ADS:2020ApJ...896L..41C</a>]
-										  </li>
-									          <li>
-										    <b>Nine New Repeating Fast Radio Burst Sources from CHIME/FRB</b>, E. Fonseca, <i>Bridget C. Andersen</i>, M. Bhardwaj. Published: ApJL 891, L6. (2020) [<a href="https://arxiv.org/abs/2001.03595">arXiv:2001.03595</a>, <a href="https://ui.adsabs.harvard.edu/abs/2020ApJ...891L...6F/abstract">ADS:2020ApJ...891L...6F</a>]
-										  </li>
-										  <li>
-										    <b>CHIME/FRB Discovery of Eight New Repeating Fast Radio Burst Sources</b>, CHIME/FRB Collaboration. Published: ApJL 885, L24. (2019) [<a href="https://arxiv.org/abs/1908.03507">arXiv:1908.03507</a>, <a href="https://ui.adsabs.harvard.edu/abs/2019ApJ...885L..24C/abstract">ADS:2019ApJ...885L..24C</a>]
-										  </li>
-										</ol>
+										<li>
+											<b>Probing the Metallicity Dependence of Fast Radio Burst Progenitors with CHIME/FRB Outrigger Dwarf Host Galaxies</b>, Yuxin Dong, Wen-fai Fong, Kenzie Nimmo, Nick Loudas, <i>Bridget C. Andersen</i>, [and 22 others]. Preprint. (2026) [<a href="https://arxiv.org/abs/2609.28629">arXiv:2609.28629</a>, <a href="https://ui.adsabs.harvard.edu/abs/2026arXiv260928629D/abstract">ADS:2026arXiv260928629D</a>]
+										</li>
+										<li>
+											<b>The CHIME/FRB Outriggers: Commissioning the Hat Creek Outrigger and an Updated Calibration Scheme for Mitigating RFI</b>, Mattias Lazda, Nina V. Gusinskaia, Gurman Sachdeva, Shion Andrew, Juan Mena-Parra, Mandana Amiri, <i>Bridget C. Andersen</i>, [and 21 others]. Preprint. (2026) [<a href="https://arxiv.org/abs/2609.10686">arXiv:2609.10686</a>, <a href="https://ui.adsabs.harvard.edu/abs/2026arXiv260910686L/abstract">ADS:2026arXiv260910686L</a>]
+										</li>
+										<li>
+											<b>Updating the PATH framework with FRB host galaxy models</b>, Clancy W. James, Nick Loudas, Michele Woodland, <i>Bridget C. Andersen</i>, [and 4 others]. Published: PASA 43, e109. (2026) [<a href="https://arxiv.org/abs/2606.10538">arXiv:2606.10538</a>, <a href="https://ui.adsabs.harvard.edu/abs/2026PASA...43..109J/abstract">ADS:2026PASA...43..109J</a>]
+										</li>
+										<li>
+											<b>Discovery of 30 Repeating Fast Radio Burst Sources and Uniform Population Statistics of 80 Repeating Sources from CHIME/FRB</b>, Amanda M. Cook, Kaitlyn Shin, Ziggy Pleunis, [and 15 others], <i>Bridget C. Andersen</i>, [and 28 others]. Preprint. (2026) [<a href="https://arxiv.org/abs/2605.08410">arXiv:2605.08410</a>, <a href="https://ui.adsabs.harvard.edu/abs/2026arXiv260508410C/abstract">ADS:2026arXiv260508410C</a>]
+										</li>
+										<li>
+											<b>The Second CHIME/FRB Catalog of Fast Radio Bursts</b>, CHIME/FRB Collaboration, Thomas C. Abbott, <i>Bridget C. Andersen</i>, [and 71 others]. Published: ApJS 283, 34. (2026) [<a href="https://arxiv.org/abs/2601.09399">arXiv:2601.09399</a>, <a href="https://ui.adsabs.harvard.edu/abs/2026ApJS..283...34C/abstract">ADS:2026ApJS..283...34C</a>]
+										</li>
+										<li>
+											<b>CHIME/FRB Outriggers: Design Overview</b>, CHIME/FRB Collaboration, Mandana Amiri, <i>Bridget C. Andersen</i>, [and 66 others]. Published: ApJ 993, 55. (2025) [<a href="https://arxiv.org/abs/2504.05192">arXiv:2504.05192</a>, <a href="https://ui.adsabs.harvard.edu/abs/2025ApJ...993...55C/abstract">ADS:2025ApJ...993...55C</a>]
+										</li>
+										<li>
+											<b>A Catalog of Local Universe Fast Radio Bursts from CHIME/FRB and the KKO</b>, CHIME/FRB Collaboration, Mandana Amiri, Daniel Amouyal, <i>Bridget C. Andersen</i>, [and 61 others]. Published: ApJS 280, 6. (2025) [<a href="https://arxiv.org/abs/2502.11217">arXiv:2502.11217</a>, <a href="https://ui.adsabs.harvard.edu/abs/2025ApJS..280....6C/abstract">ADS:2025ApJS..280....6C</a>]
+										</li>
+										<li>
+											<b>FRB 20250316A: A Brilliant and Nearby One-off Fast Radio Burst Localized to 13 pc Precision</b>, CHIME/FRB Collaboration, Thomas C. Abbott, Daniel Amouyal, <i>Bridget C. Andersen</i>, [and 82 others]. Published: ApJL 989, L48. (2025) [<a href="https://arxiv.org/abs/2506.19006">arXiv:2506.19006</a>, <a href="https://ui.adsabs.harvard.edu/abs/2025ApJ...989L..48C/abstract">ADS:2025ApJ...989L..48C</a>]
+										</li>
+										<li>
+											<b>A Very Long Baseline Interferometry Calibrator Grid at 600 MHz for Fast Radio Transient Localizations with CHIME/FRB Outriggers</b>, Shion Andrew, Calvin Leung, Alexander Li, Kiyoshi W. Masui, <i>Bridget C. Andersen</i>, [and 14 others]. Published: ApJ 981, 39. (2025) [<a href="https://arxiv.org/abs/2409.11476">arXiv:2409.11476</a>, <a href="https://ui.adsabs.harvard.edu/abs/2025ApJ...981...39A/abstract">ADS:2025ApJ...981...39A</a>]
+										</li>
+										<li>
+											<b>Host Galaxies for Four Nearby CHIME/FRB Sources and the Local Universe FRB Host Galaxy Population</b>, Mohit Bhardwaj, Daniele Michilli, Aida Yu. Kirichenko, Obinna Modilim, Kaitlyn Shin, Victoria M. Kaspi, <i>Bridget C. Andersen</i>, [and 21 others]. Published: ApJL 971, L51. (2024) [<a href="https://arxiv.org/abs/2310.10018">arXiv:2310.10018</a>, <a href="https://ui.adsabs.harvard.edu/abs/2024ApJ...971L..51B/abstract">ADS:2024ApJ...971L..51B</a>]
+										</li>
+										<li>
+											<b>Updating the First CHIME/FRB Catalog of Fast Radio Bursts with Baseband Data</b>, CHIME/FRB Collaboration, Mandana Amiri, <i>Bridget C. Andersen</i>, [and 57 others]. Published: ApJ 969, 145. (2024) [<a href="https://arxiv.org/abs/2311.00111">arXiv:2311.00111</a>, <a href="https://ui.adsabs.harvard.edu/abs/2024ApJ...969..145C/abstract">ADS:2024ApJ...969..145C</a>]
+										</li>
+										<li>
+											<b>Comprehensive Bayesian analysis of FRB-like bursts from SGR 1935+2154 observed by CHIME/FRB</b>, Utkarsh Giri, <i>Bridget C. Andersen</i>, Pragya Chawla, [and 24 others]. Preprint. (2023) [<a href="https://arxiv.org/abs/2310.16932">arXiv:2310.16932</a>, <a href="https://ui.adsabs.harvard.edu/abs/2023arXiv231016932G/abstract">ADS:2023arXiv231016932G</a>]
+										</li>
+										<li>
+											<b>Limits on Fast Radio Burst-like Counterparts to Gamma-Ray Bursts Using CHIME/FRB</b>, Alice P. Curtin, Shriharsh P. Tendulkar, Alexander Josephy, Pragya Chawla, <i>Bridget C. Andersen</i>, [and 19 others]. Published: ApJ 954, 154. (2023) [<a href="https://arxiv.org/abs/2208.00803">arXiv:2208.00803</a>, <a href="https://ui.adsabs.harvard.edu/abs/2023ApJ...954..154C/abstract">ADS:2023ApJ...954..154C</a>]
+										</li>
+										<li>
+											<b>CHIME/FRB Discovery of 25 Repeating Fast Radio Burst Sources</b>, CHIME/FRB Collaboration, <i>Bridget C. Andersen</i>, [and 57 others]. Published: ApJ 947, 83. (2023) [<a href="https://arxiv.org/abs/2301.08762">arXiv:2301.08762</a>, <a href="https://ui.adsabs.harvard.edu/abs/2023ApJ...947...83C/abstract">ADS:2023ApJ...947...83C</a>]
+										</li>
+										<li>
+											<b>Sub-second periodicity in a fast radio burst</b>, CHIME/FRB Collaboration, <i>Bridget C. Andersen</i>, [and 60 others]. Published: Nature 607, 256. (2022) [<a href="https://arxiv.org/abs/2107.08463">arXiv:2107.08463</a>, <a href="https://ui.adsabs.harvard.edu/abs/2022Natur.607..256C/abstract">ADS:2022Natur.607..256C</a>]
+										</li>
+										<li>
+											<b>A Sudden Period of High Activity from Repeating Fast Radio Burst 20201124A</b>, Adam E. Lanman, <i>Bridget C. Andersen</i>, Pragya Chawla, [and 30 others]. Published: ApJL 927, L59. (2022) [<a href="https://arxiv.org/abs/2109.09254">arXiv:2109.09254</a>, <a href="https://ui.adsabs.harvard.edu/abs/2022ApJ...927...59L/abstract">ADS:2022ApJ...927...59L</a>]
+										</li>
+										<li>
+											<b>The First CHIME/FRB Fast Radio Burst Catalog</b>, CHIME/FRB Collaboration, Mandana Amiri, <i>Bridget C. Andersen</i>, [and 72 others]. Published: ApJS 257, 59. (2021) [<a href="https://arxiv.org/abs/2106.04352">arXiv:2106.04352</a>, <a href="https://ui.adsabs.harvard.edu/abs/2021ApJS..257...59C/abstract">ADS:2021ApJS..257...59C</a>]
+										</li>
+										<li>
+											<b>A bright millisecond-duration radio burst from a Galactic magnetar</b>, CHIME/FRB Collaboration, <i>Bridget C. Andersen</i>, [and 69 others]. Published: Nature 587, 54&ndash;58. (2020) [<a href="https://arxiv.org/abs/2005.10324">arXiv:2005.10324</a>, <a href="https://ui.adsabs.harvard.edu/abs/2020Natur.587...54C/abstract">ADS:2020Natur.587...54C</a>]
+										</li>
+										<li>
+											<b>Periodic activity from a fast radio burst source</b>, CHIME/FRB Collaboration, Mandana Amiri, <i>Bridget C. Andersen</i>, [and 70 others]. Published: Nature 582, 351&ndash;355. (2020) [<a href="https://arxiv.org/abs/2001.10275">arXiv:2001.10275</a>, <a href="https://ui.adsabs.harvard.edu/abs/2020Natur.582..351C/abstract">ADS:2020Natur.582..351C</a>]
+										</li>
+										<li>
+											<b>Detection of Repeating FRB 180916.J0158+65 Down to Frequencies of 300 MHz</b>, P. Chawla, <i>Bridget C. Andersen</i>, M. Bhardwaj [and 37 others]. Published: ApJL 896, L41. (2020) [<a href="https://arxiv.org/abs/2004.02862">arXiv:2004.02862</a>, <a href="https://ui.adsabs.harvard.edu/abs/2020ApJ...896L..41C/abstract">ADS:2020ApJ...896L..41C</a>]
+										</li>
+										<li>
+											<b>Nine New Repeating Fast Radio Burst Sources from CHIME/FRB</b>, E. Fonseca, <i>Bridget C. Andersen</i>, M. Bhardwaj, [and 38 others]. Published: ApJL 891, L6. (2020) [<a href="https://arxiv.org/abs/2001.03595">arXiv:2001.03595</a>, <a href="https://ui.adsabs.harvard.edu/abs/2020ApJ...891L...6F/abstract">ADS:2020ApJ...891L...6F</a>]
+										</li>
+										<li>
+											<b>CHIME/FRB Discovery of Eight New Repeating Fast Radio Burst Sources</b>, CHIME/FRB Collaboration, <i>Bridget C. Andersen</i>, [and 55 others]. Published: ApJL 885, L24. (2019) [<a href="https://arxiv.org/abs/1908.03507">arXiv:1908.03507</a>, <a href="https://ui.adsabs.harvard.edu/abs/2019ApJ...885L..24C/abstract">ADS:2019ApJ...885L..24C</a>]
+										</li>
+									</ol>
 								</div>
 							</div>
 						</section>
